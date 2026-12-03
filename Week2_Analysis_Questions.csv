@@ -1,0 +1,18 @@
+Category,Analysis Question
+Product & Sales,Which product type generates the highest revenue?
+Product & Sales,Which product type has the highest number of products sold?
+Product & Sales,Is there a relationship between product price and sales?
+Product & Sales,Which products generate the highest revenue?
+Inventory & Orders,Which products have the lowest stock levels?
+Inventory & Orders,Is there a relationship between stock levels and products sold?
+Inventory & Orders,Which products have high order quantities compared to stock?
+Supplier Analysis,Which suppliers have the longest lead times?
+Supplier Analysis,Which supplier locations have the highest average lead times?
+Manufacturing & Quality,Which products have the highest manufacturing costs?
+Manufacturing & Quality,Which product types have the highest defect rates?
+Manufacturing & Quality,What percentage of products pass or fail inspection?
+Shipping & Transportation,Which shipping carrier has the lowest average shipping cost?
+Shipping & Transportation,Which transportation mode has the shortest shipping time?
+Shipping & Transportation,Which routes have the highest transportation costs?
+Overall Performance,Which products generate the highest revenue compared to costs?
+Overall Performance,Is there a relationship between revenue and overall costs?
