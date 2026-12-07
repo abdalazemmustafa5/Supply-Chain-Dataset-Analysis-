@@ -122,8 +122,13 @@ The complete workflow combines **Python, Oracle SQL, and Power BI** to transform
 - Predictive Analytics
 - Data Visualization
 
+## Instructor
+
+**Mohamed Assem**
+
 ## Google Drive
 
+[Access Project Files – Google Drive](https://drive.google.com/drive/folders/1DD3aCuDtnKAtm1MIUBHnTVDYO-bMH2aa?usp=sharing)
 
 ## Key Outcome
 
