@@ -1,31 +1,3 @@
-CREATE TABLE supply_raw (
-    sku                      VARCHAR2(20),
-    product_type             VARCHAR2(30),
-    price                    NUMBER(12,4),
-    availability             NUMBER,
-    number_of_products_sold  NUMBER,
-    revenue_generated        NUMBER(14,4),
-    customer_demographics    VARCHAR2(30),
-    stock_levels             NUMBER,
-    order_lead_times         NUMBER,
-    order_quantities         NUMBER,
-    shipping_times           NUMBER,
-    shipping_carriers        VARCHAR2(30),
-    shipping_costs           NUMBER(12,4),
-    supplier_name            VARCHAR2(50),
-    location                 VARCHAR2(50),
-    supplier_lead_time       NUMBER,
-    production_volumes       NUMBER,
-    manufacturing_lead_time  NUMBER,
-    manufacturing_costs      NUMBER(12,4),
-    inspection_results       VARCHAR2(20),
-    defect_rates             NUMBER(10,6),
-    transportation_modes     VARCHAR2(30),
-    routes                   VARCHAR2(30),
-    costs                    NUMBER(14,4)
-);
-
-
 CREATE TABLE dim_product_type (
     product_type_id  NUMBER        PRIMARY KEY,
     product_type     VARCHAR2(30)  NOT NULL UNIQUE
